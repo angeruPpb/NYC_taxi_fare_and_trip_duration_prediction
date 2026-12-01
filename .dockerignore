@@ -1,0 +1,15 @@
+.git
+.venv
+venv
+Data
+data
+*.parquet
+__pycache__
+.ipynb_checkpoints
+.env
+.env.*
+.aws
+.codex
+.agents
+.idea
+.vscode
